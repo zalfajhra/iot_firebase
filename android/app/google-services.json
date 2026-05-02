@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "631506047447",
+    "firebase_url": "https://iot20262c-default-rtdb.firebaseio.com",
+    "project_id": "iot20262c",
+    "storage_bucket": "iot20262c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631506047447:android:cb51c129268c987944fb92",
+        "android_client_info": {
+          "package_name": "com.example.esiot2026_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUNWoaDZrw6QTEfYqLGsh__map_mJHc70"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
